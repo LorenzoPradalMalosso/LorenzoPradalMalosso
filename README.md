@@ -37,7 +37,7 @@ My interests span software architecture, backend engineering, application securi
       <p>A shared REST API serves web and mobile clients, with a modular Spring Boot backend, Flyway migrations, JWT authentication, and role-based access control.</p>
       <p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>TypeScript</code> <code>Flutter</code> <code>PostgreSQL</code></p>
       <p><em>Academic MVP: calculations use test factors; validation of real emission factors is pending.</em></p>
-      <a href="https://github.com/LorenzoPradalMalosso/acorde"><strong>Repository</strong></a> · <a href="https://github.com/LorenzoPradalMalosso/acorde/blob/main/docs/arquitetura/arquitetura.md">Architecture</a>
+      <a href="https://github.com/LorenzoPradalMalosso/acorde"><strong>Repository</strong></a> · <a href="https://acorde-one.vercel.app">Live site</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/LorenzoPradalMalosso/Azimute"><img src="assets/azimute.png" width="100%" alt="Azimute — Scouting journey and personal progression"></a>
