@@ -1,7 +1,7 @@
 <!-- Profile README · Lorenzo Pradal Malosso -->
 
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Lorenzo Pradal Malosso — From robots to full-stack applications. Software development and robotics.">
+  <img src="assets/header.png" width="100%" alt="Lorenzo Pradal Malosso — From robots to full-stack applications. Software development and robotics.">
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ My interests span software architecture, backend engineering, application securi
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/LorenzoPradalMalosso/acorde"><img src="assets/acorde.svg" width="100%" alt="Acorde — Operational carbon footprint management"></a>
+      <a href="https://github.com/LorenzoPradalMalosso/acorde"><img src="assets/acorde.png" width="100%" alt="Acorde — Operational carbon footprint management"></a>
       <h3><a href="https://github.com/LorenzoPradalMalosso/acorde">Acorde</a></h3>
       <p><strong>Academic team project</strong></p>
       <p>A platform designed to help organizations track operational carbon emissions from electricity and commuting, monitor indicators, and organize reduction goals and actions.</p>
@@ -40,7 +40,7 @@ My interests span software architecture, backend engineering, application securi
       <a href="https://github.com/LorenzoPradalMalosso/acorde"><strong>Repository</strong></a> · <a href="https://github.com/LorenzoPradalMalosso/acorde/blob/main/docs/arquitetura/arquitetura.md">Architecture</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/LorenzoPradalMalosso/Azimute"><img src="assets/azimute.svg" width="100%" alt="Azimute — Scouting journey and personal progression"></a>
+      <a href="https://github.com/LorenzoPradalMalosso/Azimute"><img src="assets/azimute.png" width="100%" alt="Azimute — Scouting journey and personal progression"></a>
       <h3><a href="https://github.com/LorenzoPradalMalosso/Azimute">Azimute</a></h3>
       <p><strong>Independent academic project</strong></p>
       <p>Inspired by my own experience in Scouting, Azimute brings personal progression, merit badges and achievement history into one place.</p>
